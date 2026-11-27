@@ -390,9 +390,53 @@ footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
 .pass-list b{color:var(--fg)}
 .photos figure{aspect-ratio:auto;height:clamp(220px,30vw,360px)}
 </style>
+<style>
+/* ===== WhatsApp y anuncio 2027 ===== */
+.wa-ico{width:22px;height:22px;fill:currentColor;flex:none}
+.btn-wa{background:#1E8E4E;color:#fff}
+.btn-wa:hover{background:#17733F}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#1E8E4E;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.wa-float:hover{background:#17733F}
+.wa-float .wa-ico{width:32px;height:32px}
+.promo{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:16px;background:rgba(10,24,42,.66);backdrop-filter:blur(3px)}
+.promo[hidden]{display:none!important}
+.promo-card{position:relative;width:min(400px,100%,calc((100vh - 40px) * .8));border-radius:16px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);background:#16365C}
+.promo-card img{display:block;width:100%;height:auto;aspect-ratio:1080/1350}
+.promo-x{position:absolute;top:10px;right:10px;width:42px;height:42px;border-radius:50%;border:0;background:#FFFFFF;color:#16365C;font-size:22px;line-height:1;font-weight:700;cursor:pointer;display:grid;place-items:center;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.promo-x:hover{background:#F2B705}
+.promo-cta{position:absolute;left:8%;right:8%;bottom:5%;display:flex;align-items:center;justify-content:center;gap:10px;padding:14px 16px;border-radius:999px;background:#1E8E4E;color:#fff;font-family:var(--ff-body);font-weight:700;font-size:clamp(.95rem,4vw,1.08rem);text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.promo-cta:hover{background:#17733F}
+.promo-en{padding:46px 26px 26px;text-align:center;color:#fff}
+.promo-en .eye{font-size:.8rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#F28B76}
+.promo-en h2{font-size:1.7rem;margin:8px 0 14px;color:#fff}
+.promo-en .tag{display:inline-block;background:#F2B705;color:#16365C;font-weight:800;letter-spacing:.12em;padding:6px 14px;font-size:.85rem}
+.promo-en .big{display:block;font-family:var(--ff-display);font-size:2.6rem;line-height:1.1;color:#F2B705;margin:10px 0 4px}
+.promo-en p{margin:0 0 20px;color:#DDE5EF}
+.promo-en .promo-cta{position:static}
+[data-lang="es"] .promo-en{display:none} [data-lang="en"] .promo-es{display:none}
+</style>
 </head>
 <body>
 <div id="site" data-lang="es">
+<a class="wa-float js-contact" href="#contacto" aria-label="WhatsApp"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3Z"/></svg></a>
+<div class="promo" id="promo" role="dialog" aria-modal="true" aria-label="Inscripciones 2027 · Plan Primera Fila" hidden>
+  <div class="promo-card">
+    <div class="promo-es">
+      <img src="img/promo-2027.jpg" width="1080" height="1350" alt="¡Atención! Inscripciones abiertas para el periodo 2027. Plan Primera Fila: 50 % de descuento en la matrícula para los 30 primeros inscritos.">
+      <a class="promo-cta js-promo" href="#contacto"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3Z"/></svg><span>Reserva tu clase de prueba ya</span></a>
+    </div>
+    <div class="promo-en">
+      <span class="eye">Heads up!</span>
+      <h2>Enrollment is open for 2027</h2>
+      <span class="tag">FRONT ROW PLAN</span>
+      <span class="big">50% off</span>
+      <p>the enrollment fee for the first 30 students</p>
+      <a class="promo-cta js-promo" href="#contacto"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3Z"/></svg><span>Book your trial class now</span></a>
+    </div>
+    <button type="button" class="promo-x" id="promo-x" aria-label="Cerrar / Close">✕</button>
+  </div>
+</div>
+
 
 <nav class="nav" aria-label="Principal">
   <div class="container">
@@ -671,7 +715,7 @@ footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     </div>
     <div class="contact">
       <div class="contact-cta">
-        <a class="btn btn-primary" id="wa-btn" href="#" target="_blank" rel="noopener" hidden><span class="es">Escríbenos por WhatsApp</span><span class="en">Message us on WhatsApp</span></a>
+        <a class="btn btn-wa" id="wa-btn" href="#" target="_blank" rel="noopener" hidden><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3Z"/></svg><span class="es">Escríbenos por WhatsApp</span><span class="en">Message us on WhatsApp</span></a>
         <a class="btn btn-light" id="mail-btn" href="mailto:contacto@artesagora.com"><span class="es">Escríbenos al correo</span><span class="en">Email us</span></a>
       </div>
       <ul class="channels">
@@ -693,7 +737,7 @@ footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
 
 <script>
 /* ====== CONFIGURACIÓN: escribe aquí el WhatsApp con 57 adelante, por ejemplo '573001234567' ====== */
-const WHATSAPP = '';
+const WHATSAPP = '573232659618';
 const EMAIL = 'contacto@artesagora.com';
 (function(){
   const site=document.getElementById('site'), root=document.documentElement;
@@ -720,6 +764,19 @@ const EMAIL = 'contacto@artesagora.com';
     const t=document.getElementById('tel-link'); t.href='tel:+'+n; t.textContent=local.replace(/(\d{3})(\d{3})(\d{4})/,'$1 $2 $3');
     document.getElementById('tel-line').hidden=false;
   }
+  // Anuncio 2027 (una vez por visita)
+  (function(){
+    const p=document.getElementById('promo'); if(!p) return;
+    const pm=encodeURIComponent('Hola, quiero reservar mi clase de prueba con el Plan Primera Fila 2027');
+    if(n) p.querySelectorAll('.js-promo').forEach(a=>{a.href='https://wa.me/'+n+'?text='+pm;a.target='_blank';a.rel='noopener'});
+    const ss={get:k=>{try{return sessionStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{sessionStorage.setItem(k,v)}catch(e){}}};
+    function close(){p.hidden=true;ss.set('agora-promo27','1');document.removeEventListener('keydown',esc)}
+    function esc(e){if(e.key==='Escape')close()}
+    document.getElementById('promo-x').onclick=close;
+    p.addEventListener('click',e=>{if(e.target===p)close()});
+    p.querySelectorAll('.js-promo').forEach(a=>a.addEventListener('click',close));
+    if(!ss.get('agora-promo27')) setTimeout(()=>{p.hidden=false;document.addEventListener('keydown',esc);document.getElementById('promo-x').focus()},700);
+  })();
   document.getElementById('yr').textContent=new Date().getFullYear();
   // Encuesta de enganche
   (function(){
